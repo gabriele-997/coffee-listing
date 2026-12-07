@@ -1,14 +1,19 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-
 import './App.css'
+import Hero from './components/Hero'
 
 function App() {
 
   return (
-    <section>
-      <h1>Coffe Listing</h1>
-    </section>
+    <>
+    <Hero />
+    <main className="container">
+      <section className="our-collection">
+          <h1 className="title">Our Collection</h1>
+          <p className="description">Introducing our Coffee Collection, a selection of unique coffees from different roast types and origins, expertly roasted in small batches and shipped fresh weekly.</p>
+      </section>
+    </main>
+   
+    </>
   )
 }
 
