@@ -1,0 +1,65 @@
+.card-item{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card-img{
+    position: relative;
+}
+
+.card-img img{
+    width: 100%;
+    aspect-ratio: 13 / 8;
+    object-fit: cover;
+    max-height: 260px;
+    border-radius: 16px;
+}
+
+.card-badge{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #F6C768;
+    color: #1B1D1F;
+    padding: 5px 10px;
+    border-radius: 250px;
+    font-size: 0.875rem;
+    font-weight: bold;
+}
+
+.card-title{
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-price{
+    background-color: #BEE3CC;
+    border-radius: 8px;
+    color: #1B1D1F;
+    padding: 5px 10px;
+    font-size: 0.875rem;
+    font-weight: 800;
+}
+
+.card-rating{
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-rating p {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.card-rating .card-votes{
+    color: #6F757C;
+}
+
+.sold-out{
+    color: #ED735D;
+    font-weight: bold;
+}
+

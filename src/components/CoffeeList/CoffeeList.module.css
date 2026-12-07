@@ -1,0 +1,13 @@
+.coffee-list{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    place-items: center;
+}
+
+@media (min-width: 768px){
+    .coffee-list{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+

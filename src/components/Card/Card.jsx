@@ -1,0 +1,23 @@
+import classes from './Card.module.css'
+import Star_fill from '../../assets/Star_fill.svg'
+import Star from '../../assets/Star.svg'
+
+export default function Card({coffee}){
+    return (
+        <div className={classes["card-item"]}>
+            <div className={classes["card-img"]}>
+                {coffee.popular && <div className={classes["card-badge"]}>Popular</div>}
+                <img src={coffee.image}></img>
+            </div>
+            <div className={classes["card-title"]}><h3>{coffee.name}</h3> <span className={classes["card-price"]}>{coffee.price}</span></div>
+        
+            <div className={classes["card-rating"]}>
+                {coffee.rating ? ( <p><img src={Star_fill}></img>{coffee.rating} <span className={classes["card-votes"]}>({coffee.votes})</span></p> ) : (
+                    <p><img src={Star}></img> <span className={classes["card-votes"]}> No ratings</span></p>
+                )}
+               
+                {!coffee.available && <p className={classes["sold-out"]}>Sold out</p> }
+            </div>
+        </div>
+    )
+}
