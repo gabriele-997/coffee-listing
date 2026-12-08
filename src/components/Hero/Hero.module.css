@@ -1,4 +1,4 @@
-.hero-section{
+.hero-header{
   background: url('../../assets/bg-cafe.jpg') no-repeat center center / cover;
-  min-height: 300px;
+  height: 300px;
 }
