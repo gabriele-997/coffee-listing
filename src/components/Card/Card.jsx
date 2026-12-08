@@ -9,7 +9,7 @@ export default function Card({coffee}){
                 {coffee.popular && <div className={classes["card-badge"]}>Popular</div>}
                 <img src={coffee.image}></img>
             </div>
-            <div className={classes["card-title"]}><h3>{coffee.name}</h3> <span className={classes["card-price"]}>{coffee.price}</span></div>
+            <div className={classes["card-title"]}><h2>{coffee.name}</h2> <span className={classes["card-price"]}>{coffee.price}</span></div>
         
             <div className={classes["card-rating"]}>
                 {coffee.rating ? ( <p><img src={Star_fill}></img>{coffee.rating} <span className={classes["card-votes"]}>({coffee.votes})</span></p> ) : (
