@@ -1,6 +1,5 @@
 {
   "name": "coffee_listing",
-  "homepage": "https://gabriele-997.github.io/coffee-listing",
   "private": true,
   "version": "0.0.0",
   "type": "module",
