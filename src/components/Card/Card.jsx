@@ -13,7 +13,7 @@ export default function Card({coffee}){
         
             <div className={classes["card-rating"]}>
                 {coffee.rating ? ( <p><img src={Star_fill} alt=""/>{coffee.rating} <span className={classes["card-votes"]}>({coffee.votes})</span></p> ) : (
-                    <p><img src={Star} alt="" /> <span className={classes["card-votes"]}> No ratings</span></p>
+                    <p><img src={Star} alt="" /> <span className={classes["card-votes"]}>No ratings</span></p>
                 )}
                
                 {!coffee.available && <p className={classes["sold-out"]}>Sold out</p> }

@@ -45,7 +45,7 @@ export default function CoffeeList(){
       
         <div className={classes.filters}>
             <button className={filter === "all" ? classes.active : ""} onClick={() => setFilter("all")} >All Products</button>
-            <button className={filter === "available" ? classes.active : ""} onClick={() => setFilter("available")} > Aviable Now</button>
+            <button className={filter === "available" ? classes.active : ""} onClick={() => setFilter("available")} > Available Now</button>
         </div>
 
 

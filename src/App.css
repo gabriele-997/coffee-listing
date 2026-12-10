@@ -63,14 +63,14 @@ h2{
 
 
 .title{
-  margin: 1em 0;
+  margin: 4rem 0 0.5rem 0;
 }
 
 
 .our-collection::before{
   content: "";
   position: absolute;
-  top:50px;
+  top: 64px;
   left: 49%;
   background: url("./assets/vector.svg") no-repeat center / contain;
   width: 253px;
