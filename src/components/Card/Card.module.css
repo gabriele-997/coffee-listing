@@ -24,9 +24,9 @@
     background-color: var(--bg-badge);
     color: var(--text-dark);
     padding: 5px 10px;
-    border-radius: 250px;
-    font-size: var(--fs-xs);
-    font-weight: 700;
+    border-radius: 12px;
+    font-size: 0.625rem;
+    font-weight: 600;
 }
 
 .card-title{
@@ -37,7 +37,8 @@
 }
 
 .card-title h2{
-    font-size: 1.125rem;
+    font-size: 1rem;
+    font-weight: 600;
 }
 
 .card-price{
@@ -54,6 +55,7 @@
 .card-rating{
     display: flex;
     justify-content: space-between;
+    font-weight: 600;
 }
 
 .card-rating p {
