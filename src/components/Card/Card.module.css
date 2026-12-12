@@ -26,7 +26,7 @@
     padding: 5px 10px;
     border-radius: 250px;
     font-size: var(--fs-xs);
-    font-weight: bold;
+    font-weight: 700;
 }
 
 .card-title{
@@ -46,7 +46,7 @@
     color: var(--text-dark);
     padding: 5px 10px;
     font-size: var(--fs-xs);
-    font-weight: 800;
+    font-weight: 700;
     flex-shrink: 0;
     white-space: nowrap;
 }
@@ -70,7 +70,7 @@
 
 .sold-out{
     color: var(--text-soldout);
-    font-weight: bold;
+    font-weight: 700;
     font-size: var(--fs-sm);
 }
 
