@@ -1,0 +1,78 @@
+.card-item{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem
+}
+
+.card-img{
+    position: relative;
+}
+
+.card-img img{
+    width: 100%;
+    object-fit: cover;
+    height: 160px;
+    max-height: 160px;
+    border-radius: 16px;
+}
+
+.card-badge{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: var(--bg-badge);
+    color: var(--text-dark);
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 0.625rem;
+    font-weight: 600;
+}
+
+.card-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card-title h2{
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.card-price{
+    background-color: var(--bg-price);
+    border-radius: 8px;
+    color: var(--text-dark);
+    padding: 5px 10px;
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.card-rating{
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+}
+
+.card-rating p {
+    display: flex;
+    align-items: center;
+    font-size: var(--fs-sm);
+    gap: 4px;
+}
+
+.card-rating .card-votes{
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+}
+
+.sold-out{
+    color: var(--text-soldout);
+    font-weight: 700;
+    font-size: var(--fs-sm);
+}
+
